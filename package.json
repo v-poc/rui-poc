@@ -1,6 +1,6 @@
 {
   "name": "rui-poc",
-  "version": "0.4.27",
+  "version": "0.4.28",
   "description": "The RUI POC - Mobile web UI components based on react-hooks and vite-plus",
   "license": "MIT",
   "repository": {
@@ -24,11 +24,12 @@
     "@vitejs/plugin-react": "^6.0.5",
     "axios": "^1.23.0",
     "less": "^4.9.1",
+    "mockjs": "1.1.0",
     "rui-next": "^0.50.0",
     "typescript": "^7.1.2",
-    "vite": "npm@voidzero-dev/vite-plus-core@0.2.7",
-    "vite-plugin-mock": "2.9.6",
-    "vite-plus": "0.2.7"
+    "vite": "catalog:",
+    "vite-plugin-mock": "3.0.2",
+    "vite-plus": "catalog:"
   },
   "engines": {
     "node": "^20.19.0 || >=22.12.0",

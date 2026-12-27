@@ -12,13 +12,9 @@ export default defineConfig({
     react(),
     viteMockServe({
       mockPath: "src/mock",
-      localEnabled: true,
-      prodEnabled: true,
+      ignore: /index\.ts$/,
+      enable: true,
       logger: true,
-      injectCode: `
-        import { setupMock } from "./mock/index";
-        setupMock();
-      `,
     }),
   ],
   base: "/rui-poc/",
